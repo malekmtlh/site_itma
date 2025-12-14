@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" method="post" id="f">
+        <div class="error" id="errorNom"></div>
+        <label for="">Nom</label><br><br>
+        <input type="text" id="nom" placeholder="entre le nom" minlength="4" required>
+        <div class="error" id="errorAge"></div>
+        <label for="">Age</label><br><br>
+        <input type="number" id="age" placeholder="entre le age" required>
+        <div class="error" id="errorAnnee"></div>
+        <label for="">Année</label><br><br>
+        <input type="date" id="annee" required>
+        <div class="error" id="errorprix"></div>
+        <label for="">prix</label>
+        <input type="number" id="prix" required>
+        <div class="error" id="errorquantiti"></div>
+        <label for="">quantiti</label>
+        <input type="number" id="quantiti" required>
+        <div  class="error" id="errormsg"></div>
+        <button type="submit">valider</button>
+        <button type="reset">cancel</button>
+    </form>
+    <script>
+        document.getElementById("f").addEventListener("submit",function(e){
+            event.preventDefault();
+            const Nom=document.getElementById("nom");
+            const Age=document.getElementById("age");
+            const Année=document.getElementById("annee");
+            const prix=document.getElementById("prix");
+            const quantiti=document.getElementById("quantiti");
+
+            const errNom=document.getElementById("errorNom");
+            const errAge=document.getElementById("errorAge");
+            const errAnnee=document.getElementById("errorAnnee");
+            const errPrix=document.getElementById("errorprix");
+            const errQuantiti=document.getElementById("errorquantiti");
+            const errMsgerr=document.getElementById("errormsg")
+
+            errNom.textContent="";
+            errAge.textContent="";
+            errAnnee.textContent="";
+            errPrix.textContent="";
+            errQuantiti.textContent="";
+            errMsgerr.textContent="";
+            function valider(){
+
+            if(Age<18){ 
+                errAge.textContent="aaaa";
+                valid=false;
+        }
+        if(prix>0){
+            errPrix.textContent="";
+            valid=false;
+        }
+        if(quantiti>0){
+            errQuantiti.textContent="";
+            valid=false;
+
+        }
+            }
+        }
+
+
+
+
+
+
+
+        )
+    </script>
+
+</body>
+</html>
